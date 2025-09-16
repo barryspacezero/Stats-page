@@ -1,0 +1,98 @@
+export const incomeTrendData = {
+  labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+  datasets: [
+    {
+      label: 'Income',
+      data: [2500, 4500, 6500, 5000, 7500, 6000],
+      backgroundColor: 'rgba(167, 139, 250, 0.5)',
+      borderColor: 'rgba(167, 139, 250, 1)',
+      borderWidth: 1,
+      fill: true,
+      tension: 0.4,
+      icons: ['edit', 'delete', null, 'edit', 'delete', 'edit'],
+    },
+    {
+      label: 'momGrowth',
+      data: [10, 80, -23, 50, 50, -10],
+      backgroundColor: 'rgba(209, 20, 70, 0.5)',
+      borderColor: 'rgba(209, 20, 70, 1)',
+      borderWidth: 2,
+      fill: false,
+      tension: 0.4,
+      yAxisID: 'y1',
+    },
+  ],
+};
+
+export const invoices = [
+  {
+    id: 1,
+    clientName: 'Client Name',
+    amount: '1,25,000',
+    dueDate: '2024-06-15',
+    status: 'Update Status',
+  },
+  {
+    id: 2,
+    clientName: 'Client Name',
+    amount: '1,25,000',
+    dueDate: '2024-06-15',
+    status: 'Unpaid',
+  },
+  {
+    id: 3,
+    clientName: 'Income Trend',
+    amount: '1,25,000',
+    dueDate: '2024-06-15',
+    status: 'Disputed',
+  },
+  {
+    id: 4,
+    clientName: 'Income Trend',
+    amount: '1,25,000',
+    dueDate: '2024-06-15',
+    status: 'Paid',
+  },
+  {
+    id: 5,
+    clientName: 'Income Trend',
+    amount: '1,25,000',
+    dueDate: '2024-06-15',
+    status: 'Partially Paid',
+  },
+  {
+    id: 6,
+    clientName: 'Income Trend',
+    amount: '1,25,000',
+    dueDate: '2024-06-15',
+    status: 'Paid',
+  },
+  {
+    id: 7,
+    clientName: 'Income Trend',
+    amount: '1,25,000',
+    dueDate: '2024-06-15',
+    status: 'Overdue',
+  },
+  {
+    id: 8,
+    clientName: 'Income Trend',
+    amount: '1,25,000',
+    dueDate: '2024-06-15',
+    status: 'Awaited',
+  },
+  {
+    id: 9,
+    clientName: 'Income Trend',
+    amount: '1,25,000',
+    dueDate: '2024-06-15',
+    status: 'Draft',
+  },
+  {
+    id: 10,
+    clientName: 'Income Trend',
+    amount: '1,25,000',
+    dueDate: '2024-06-15',
+    status: 'Paid',
+  },
+];
